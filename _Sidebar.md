@@ -1,4 +1,4 @@
-- [Home](https://github.com/CExtensions/Net-Documentation/wiki)
+- [Home](https://github.com/CedricDumont/CExtensions-Net/wiki)
 - CExtensions.Common
 - CExtensions.Xml
 - [CExtensions.Effort](CExtensions-Effort-Home)

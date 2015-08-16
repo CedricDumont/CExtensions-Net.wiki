@@ -1,1 +1,1 @@
-[wiki home](https://github.com/CExtensions/Net-Documentation/wiki) - [cedric.dumont.com](http://cedric-dumont.com/) 
+[wiki home](https://github.com/CedricDumont/CExtensions-Net/wiki) - [cedric.dumont.com](http://cedric-dumont.com/) 

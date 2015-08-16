@@ -1,6 +1,5 @@
-This page is the home of [CExtensions/Net-Effort](https://github.com/CExtensions/Net-Effort) Documentation.
+The CExtensions.Effort allows you create
 
-The CExtensions/Net-Effortproject allows you create
 DBContext from Xml files using XMLDataLoader :
 
 - [using the XMLDataLoader](CExtensions-Effort-XmlDataLoader)

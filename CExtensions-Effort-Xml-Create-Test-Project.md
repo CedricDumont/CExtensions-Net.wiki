@@ -1,6 +1,6 @@
 This page describes how to test a project (A service method) using xml files as input and an expected output.
 
-you can also check the following sample project [SampleApp.Test project](https://github.com/CExtensions/Net-Effort/tree/master/src/CExtensions.Effort.SampleApp.Test)
+you can also check the following sample project [SampleApp.Test project](https://github.com/CedricDumont/CExtensions-Net/tree/master/src/CExtensions.Effort.SampleApp.Test)
 that uses xml input and expected data to test a service.
 
 ### here are the required steps
