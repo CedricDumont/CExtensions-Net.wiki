@@ -1,0 +1,5 @@
+- [Home](https://github.com/CExtensions/Net-Documentation/wiki)
+- CExtensions.Common
+- CExtensions.Xml
+- [CExtensions.Effort](CExtensions-Effort-Home)
+- CExtensions.EntityFramework
